@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import {
   ArrowDownWideNarrow,
+  ArrowUpRight,
   Bell,
   Bookmark,
   BookOpen,
@@ -23,6 +24,7 @@ import {
   Settings2,
   Settings,
   SlidersHorizontal,
+  Star,
   Trash2,
   X,
 } from 'lucide-react';
@@ -61,6 +63,9 @@ import {
   type Paper,
   type Preferences,
 } from '@/lib/library';
+
+const repository = 'https://github.com/IAMXII/PaperLens';
+const starRequest = '如果 PaperLens 对你有帮助，欢迎到 GitHub 点个 Star';
 
 const pages = {
   library: '我的文献库',
@@ -467,19 +472,20 @@ export default function Home() {
             <Settings size={18} />
             设置与导出
           </button>
-          <a
-            className="profile"
-            target="_blank"
-            rel="noreferrer"
-            href="https://github.com/IAMXII/PaperLens"
-          >
-            <span className="avatar">
-              <GitHub size={19} />
-            </span>
-            <span>
-              PaperLens<small>GitHub · MIT 开源</small>
-            </span>
-          </a>
+          <div className="project-credit">
+            <a
+              className="creator-link"
+              href="https://github.com/IAMXII"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="访问作者 IAMXII 的 GitHub 主页"
+            >
+              <GitHub size={18} /> @IAMXII <ArrowUpRight size={15} />
+            </a>
+            <a className="star-request" href={repository} target="_blank" rel="noopener noreferrer">
+              如果 PaperLens 对你有帮助，欢迎到 GitHub <strong>点个 Star</strong>
+            </a>
+          </div>
         </div>
       </aside>
       <main>
@@ -554,6 +560,20 @@ export default function Home() {
                 <Bell size={20} />
                 {!!unseen.length && <i />}
               </button>
+              <a
+                className="github-star"
+                href={repository}
+                target="_blank"
+                rel="noopener noreferrer"
+                title={starRequest}
+                aria-label="Star on GitHub · 前往 IAMXII/PaperLens 开源仓库"
+              >
+                <GitHub size={18} />
+                <span>
+                  <span className="star-verb">Star on </span>GitHub
+                </span>
+                <Star size={15} fill="currentColor" aria-hidden="true" />
+              </a>
               <button
                 className="primary add"
                 aria-label="添加文献"

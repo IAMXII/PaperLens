@@ -358,42 +358,7 @@ nav {
   font-weight: 450;
   min-height: 41px;
 }
-.profile {
-  border-top: 1px solid #e4e6ee;
-  display: flex;
-  justify-content: flex-start;
-  text-align: left;
-  width: 100%;
-  margin-top: 15px;
-  gap: 11px;
-  padding: 20px 11px 23px;
-  font-size: 0.9rem;
-  font-weight: 570;
-}
-.profile small {
-  font-size: 0.75rem;
-  color: var(--muted);
-  display: flex;
-  align-items: center;
-  gap: 4px;
-  margin-top: 3px;
-  font-weight: 400;
-}
-.avatar {
-  display: grid;
-  place-items: center;
-  width: 36px;
-  height: 36px;
-  background: linear-gradient(135deg, #d9e3ff, #e5dcff 65%, #e8d9fc);
-  font-size: 0.84rem;
-  font-weight: 650;
-  border-radius: 50%;
-  color: #6347c7;
-}
-.profile > svg {
-  margin-left: auto;
-  color: var(--muted);
-}
+
 main {
   margin-left: var(--rail);
   transition: margin-left 0.2s;
@@ -1544,9 +1509,6 @@ input[type='range'] {
   }
   .top-actions {
     gap: 13px;
-  }
-  .profile {
-    gap: 7px;
   }
   .paper {
     gap: 15px;

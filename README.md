@@ -4,6 +4,7 @@
   <p>面向 3D 视觉和自动驾驶的开源文献库</p>
   <p>Search new papers, organize a reading list and keep illustrated notes in your browser.</p>
   <p><a href="https://iamxii.github.io/PaperLens/"><strong>打开在线版 · Try PaperLens</strong></a>　·　<a href="#quick-start">Quick start</a>　·　<a href="LICENSE">MIT</a></p>
+  <p>如果 PaperLens 对你有帮助，欢迎给这个项目点个 ⭐ Star。</p>
 </div>
 
 ![PaperLens 的山脊点云插画](src/ridge.webp)
